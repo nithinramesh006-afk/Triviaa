@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFF4F1EA" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/lvl" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="18sp" android:textStyle="bold" android:textColor="#1D1B16" />
+        <ProgressBar android:id="@+id/bar" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="12dp" android:layout_marginTop="6dp" />
+        <TextView android:id="@+id/prog" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="#6F6A5D" />
+        <TextView android:id="@+id/cat" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:textSize="12sp" android:textStyle="bold" android:textColor="#5B4BDB" />
+        <TextView android:id="@+id/q" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textSize="22sp" android:textStyle="bold" android:textColor="#1D1B16" />
+        <EditText android:id="@+id/ans" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:hint="Type your answer…" android:singleLine="true"
+            android:inputType="textNoSuggestions" android:imeOptions="actionDone" android:textColor="#1D1B16" />
+        <Button android:id="@+id/check" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Check" />
+        <TextView android:id="@+id/fb" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:textSize="16sp" android:textColor="#1D1B16" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="16dp">
+            <Button android:id="@+id/prev" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="‹ Prev" />
+            <Button android:id="@+id/show" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Answer" />
+            <Button android:id="@+id/next" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Next ›" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
